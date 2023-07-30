@@ -1,3 +1,3 @@
-## Archer Scripts with Golang
+## Archer Scripts
 - [x] Support Golang
 - [ ] Support Javascript
