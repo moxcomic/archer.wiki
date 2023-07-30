@@ -1,5 +1,8 @@
 Type define
 
+## Import
+`github.com/go-rod/rod/lib/proto`
+
 ## proto.Point
 | Param Name |  Param Type | Desc |
 |    ----    |     ----    | ---- |
