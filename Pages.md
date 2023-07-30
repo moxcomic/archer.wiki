@@ -9,7 +9,7 @@ Get the current game page object
 | ---- | ---- | ---- |
 
 ## Pages
-### get pages pool
+### Get pages pool
 | Param Name | Param Type | Desc |
 | ---- | ---- | ---- |
 
