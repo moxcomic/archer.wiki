@@ -1,5 +1,8 @@
 Get the current game page object
 
+## Import
+`github.com/moxcomic/pages`
+
 ## Inst
 ### Current game page object, any use of this library must first create the object.
 | Param Name | Param Type | Desc |
