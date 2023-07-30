@@ -9,6 +9,17 @@ Type define
 |     X      |   float64   |   -  |
 |     Y      |   float64   |   -  |
 
+## proto.NewPoint
+| Param Name |  Param Type | Desc |
+|    ----    |     ----    | ---- |
+|     X      |   float64   |   -  |
+|     Y      |   float64   |   -  |
+#### returns
+| Param Name |    Param Type  | Desc |
+|    ----    |       ----     | ---- |
+|   Value    | proto.NewPoint |   -  |
+
+
 ## proto.InputMouseButton
 |      Param Name      |  Param Type | Value | Desc |
 |         ----         |     ----    | ----  | ---- |
