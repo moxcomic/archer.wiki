@@ -8,100 +8,100 @@ This library is used to perform actions in the game.
 | Param Name | Param Type | Desc |
 | ---- | ---- | ---- |
 
-## Join
-### Join the matchmaking queue
-| Param Name | Param Type | Desc |
-|    ----    |    ----    | ---- |
-|   RoomID   |    int     |   -  |
-|  RoomType  |    int     | always `0` |
+> ## Join
+> ### Join the matchmaking queue
+> | Param Name | Param Type | Desc |
+> |    ----    |    ----    | ---- |
+> |   RoomID   |    int     |   -  |
+> |  RoomType  |    int     | always `0` |
 
-## ReJoin
-### temporarily unused
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
+> ## ReJoin
+> ### temporarily unused
+> | Param Name | Param Type | Desc |
+> | ---- | ---- | ---- |
 
-## CancelJoin
-### Cancel the matching queue that has joined
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
+> ## CancelJoin
+> ### Cancel the matching queue that has joined
+> | Param Name | Param Type | Desc |
+> | ---- | ---- | ---- |
 
-## Confirm
-### temporarily unused
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
+> ## Confirm
+> ### temporarily unused
+> | Param Name | Param Type | Desc |
+> | ---- | ---- | ---- |
 
-## BackToHome
-### Used at the end of a match to return to the main page
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
+> ## BackToHome
+> ### Used at the end of a match to return to the main page
+> | Param Name | Param Type | Desc |
+> | ---- | ---- | ---- |
 
-## Discard
-### discard mahjong tiles
-| Param Name | Param Type | Desc |
-|    ----    |    ----    | ---- |
-|    Tile    |   string   |   -  |
-|  Tsumogiri |    bool    |   -  |
+> ## Discard
+> ### discard mahjong tiles
+> | Param Name | Param Type | Desc |
+> |    ----    |    ----    | ---- |
+> |    Tile    |   string   |   -  |
+> |  Tsumogiri |    bool    |   -  |
 
-## Riichi
-### Riichi and Discard mahjong tiles
-| Param Name | Param Type | Desc |
-|    ----    |    ----    | ---- |
-|    Tile    |   string   |   -  |
-|  Tsumogiri |    bool    |   -  |
+> ## Riichi
+> ### Riichi and Discard mahjong tiles
+> | Param Name | Param Type | Desc |
+> |    ----    |    ----    | ---- |
+> |    Tile    |   string   |   -  |
+> |  Tsumogiri |    bool    |   -  |
 
-## Chii
-### Chii mahjong tiles
-| Param Name | Param Type | Desc |
-|    ----    |    ----    | ---- |
-|   Tile0    |   string   |   -  |
-|   Tile1    |   string   |   -  |
+> ## Chii
+> ### Chii mahjong tiles
+> | Param Name | Param Type | Desc |
+> |    ----    |    ----    | ---- |
+> |   Tile0    |   string   |   -  |
+> |   Tile1    |   string   |   -  |
 
-## Pon
-### Pon mahjong tiles
-| Param Name | Param Type | Desc |
-|    ----    |    ----    | ---- |
-|   Tile0    |   string   |   -  |
-|   Tile1    |   string   |   -  |
+> ## Pon
+> ### Pon mahjong tiles
+> | Param Name | Param Type | Desc |
+> |    ----    |    ----    | ---- |
+> |   Tile0    |   string   |   -  |
+> |   Tile1    |   string   |   -  |
 
-## Daimingkan
-### Daimingkan mahjong tiles
-| Param Name | Param Type | Desc |
-|    ----    |    ----    | ---- |
-|    Tile    |   string   |   -  |
+> ## Daimingkan
+> ### Daimingkan mahjong tiles
+> | Param Name | Param Type | Desc |
+> |    ----    |    ----    | ---- |
+> |    Tile    |   string   |   -  |
 
-## Kakan
-### Kakan mahjong tiles
-| Param Name | Param Type | Desc |
-|    ----    |    ----    | ---- |
-|    Tile    |   string   |   -  |
+> ## Kakan
+> ### Kakan mahjong tiles
+> | Param Name | Param Type | Desc |
+> |    ----    |    ----    | ---- |
+> |    Tile    |   string   |   -  |
 
-## Ankan
-### Ankan mahjong tiles
-| Param Name | Param Type | Desc |
-|    ----    |    ----    | ---- |
-|    Tile    |   string   |   -  |
+> ## Ankan
+> ### Ankan mahjong tiles
+> | Param Name | Param Type | Desc |
+> |    ----    |    ----    | ---- |
+> |    Tile    |   string   |   -  |
 
-## Ryuukyoku
-### Ryuukyoku by Kyuushu kyuuhai
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
+> ## Ryuukyoku
+> ### Ryuukyoku by Kyuushu kyuuhai
+> | Param Name | Param Type | Desc |
+> | ---- | ---- | ---- |
 
-## Tsumo
-### Win by Tsumo
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
+> ## Tsumo
+> ### Win by Tsumo
+> | Param Name | Param Type | Desc |
+> | ---- | ---- | ---- |
 
-## Ron
-### Win by Ron
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
+> ## Ron
+> ### Win by Ron
+> | Param Name | Param Type | Desc |
+> | ---- | ---- | ---- |
 
-## Cancel
-### Cancel `chii, pon, ankan, kakan, ron, tsumo` actions
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
+> ## Cancel
+> ### Cancel `chii, pon, ankan, kakan, ron, tsumo` actions
+> | Param Name | Param Type | Desc |
+> | ---- | ---- | ---- |
 
-## ComeBack
-### click the `I'm back` button after disconnecting
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
+> ## ComeBack
+> ### click the `I'm back` button after disconnecting
+> | Param Name | Param Type | Desc |
+> | ---- | ---- | ---- |
