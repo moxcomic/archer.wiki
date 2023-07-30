@@ -4,7 +4,7 @@ This library is used to perform actions in the game.
 `tenhouclient "github.com/moxcomic/engine/tenhou_client"`
 
 ## Inst
-### Get a new tenhou action object, any use of this library must first create the object.
+### Get tenhou action object, any use of this library must first create the object.
 | Param Name | Param Type | Desc |
 | ---- | ---- | ---- |
 
