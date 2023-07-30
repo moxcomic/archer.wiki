@@ -9,7 +9,7 @@ This library is used to perform actions in the game.
 | ---- | ---- | ---- |
 
 > ## GOK
-> ### automatic call
+> ### Automatic call
 > | Param Name | Param Type | Desc |
 > | ---- | ---- | ---- |
 
@@ -21,7 +21,7 @@ This library is used to perform actions in the game.
 > |  RoomType  |    int     | always `0` in matching queue |
 
 > ## ActionReJoin
-> ### automatic call
+> ### Automatic call
 > | Param Name | Param Type | Desc |
 > | ---- | ---- | ---- |
 
@@ -31,7 +31,7 @@ This library is used to perform actions in the game.
 > | ---- | ---- | ---- |
 
 > ## Lobby
-> ### join the private room
+> ### Join the private room
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |   RoomID   |    int     |   -  |
@@ -42,12 +42,12 @@ This library is used to perform actions in the game.
 > | ---- | ---- | ---- |
 
 > ## Bye
-> ### automatic call
+> ### Automatic call
 > | Param Name | Param Type | Desc |
 > | ---- | ---- | ---- |
 
 > ## ActionDiscard
-> ### discard mahjong tiles
+> ### Discard mahjong tiles
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Tile    |   string   |   -  |
