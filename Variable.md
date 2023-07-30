@@ -9,7 +9,7 @@ In scripts, the entire object will be released at the end of each call, so this 
 | ---- | ---- | ---- |
 
 > ## GetVar
-> ### get the original object
+> ### Get the original object
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Name    |   string   |   -  |
@@ -19,7 +19,7 @@ In scripts, the entire object will be released at the end of each call, so this 
 > |   Value1   |    any     |   -  |
 
 > ## GetBool
-> ### get the bool value of object
+> ### Get the bool value of object
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Name    |   string   |   -  |
@@ -29,7 +29,7 @@ In scripts, the entire object will be released at the end of each call, so this 
 > |   Value1   |    bool    |   -  |
 
 > ## GetString
-> ### get the string value of object
+> ### Get the string value of object
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Name    |   string   |   -  |
@@ -39,7 +39,7 @@ In scripts, the entire object will be released at the end of each call, so this 
 > |   Value1   |   string   |   -  |
 
 > ## GetInt
-> ### get the int value of object
+> ### Get the int value of object
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Name    |   string   |   -  |
@@ -49,7 +49,7 @@ In scripts, the entire object will be released at the end of each call, so this 
 > |   Value1   |    int     |   -  |
 
 > ## GetFloat64
-> ### get the float64 value of object
+> ### Get the float64 value of object
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Name    |   string   |   -  |
@@ -59,7 +59,7 @@ In scripts, the entire object will be released at the end of each call, so this 
 > |   Value1   |   float64  |   -  |
 
 > ## GetByte
-> ### get the byte value of object
+> ### Get the byte value of object
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Name    |   string   |   -  |
@@ -69,14 +69,14 @@ In scripts, the entire object will be released at the end of each call, so this 
 > |   Value1   |   []byte   |   -  |
 
 > ## SetVar
-> ### set the value of object
+> ### Set the value of object
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Name    |   string   |   -  |
 > |    Value   |    any     |   -  |
 
 > ## DeleteVar
-> ### delete the value of object
+> ### Delete the value of object
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Name    |   string   |   -  |
