@@ -3,6 +3,9 @@ This library is used to perform actions in the game.
 ## Import
 `github.com/moxcomic/Archer/actions`
 
+## Attention
+Only can use it on `built-in` mode
+
 ## NewMajsoulActions
 ### Create a new mahjong soul action object, any use of this library must first create the object.
 | Param Name | Param Type | Desc |
