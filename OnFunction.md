@@ -21,7 +21,7 @@
 
 ### onExecute
 #### This function will be called every time the AI returns a result
-| Param Name | Param Type | Function Return |
+| Param Name | Param Type |       Desc      |
 |    ----    |    ----    |       ----      |
 |   result   | *lq.NotifyAIResult |    -    |
 |    risk    |  []float64 |        -        |
