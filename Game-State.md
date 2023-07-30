@@ -3,6 +3,9 @@ A library that records all game information
 ## Import
 `github.com/moxcomic/Archer/gamestate`
 
+## Attention
+`Always arrange in order of Self👇, Shimocha👉, Toimen👆, Kamicha👈`
+
 ## Inst
 ### Get game state object, any use of this library must first create the object.
 | Param Name | Param Type | Desc |
