@@ -12,7 +12,7 @@ A library that records all game information
 > ### Current wind
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |   Values   |    int     |   -   |   -  |
@@ -21,7 +21,7 @@ A library that records all game information
 > ### ----
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |   Values   |    int     |   -   |   -  |
@@ -30,7 +30,7 @@ A library that records all game information
 > ### Kyoku
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |   Values   |    int     |   -   |   -  |
@@ -39,7 +39,7 @@ A library that records all game information
 > ### All player discard tiles
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |   Values   | [][]string |   -   |   -  |
@@ -48,7 +48,7 @@ A library that records all game information
 > ### All player Riichi state
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |   Values   |  [][]bool  |   -   |   -  |
@@ -58,7 +58,7 @@ A library that records all game information
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Type    |   uint32   |   -   |   -  |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Value   |    bool    |   -   |   -  |
@@ -68,7 +68,7 @@ A library that records all game information
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Type    |   uint32   |   -   |   -  |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Value   |    bool    |   -   |   -  |
@@ -83,7 +83,7 @@ A library that records all game information
 > ### Get `self` hand tiles
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Value   |  []string  |   -   |   -  |
@@ -93,7 +93,7 @@ A library that records all game information
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Type    |   uint32   |    -  |   -  |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Value   |  []string  |   -   |   -  |
@@ -102,7 +102,7 @@ A library that records all game information
 > ### Get left tile count
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
-> returns
+> #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Value   |    int     |   -   |   -  |
