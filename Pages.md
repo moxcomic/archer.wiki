@@ -1,0 +1,21 @@
+Get the current game page object
+
+## Inst
+### Current game page object, any use of this library must first create the object.
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
+
+## Pages
+### get pages pool
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
+
+> ### Get
+> | Param Name | Param Type | Desc |
+> |    ----    |    ----    | ---- |
+> |   Index    |     int    | always `0` |
+
+>> #### Mouse
+>> Get the mouse object
+>> | Param Name | Param Type | Desc |
+>> | ---- | ---- | ---- |
