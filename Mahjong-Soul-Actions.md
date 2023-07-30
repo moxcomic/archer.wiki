@@ -81,8 +81,8 @@ This library is used to perform actions in the game.
 |    ----    |    ----    | ---- |
 |    Tile    |   string   |   -  |
 
-## Ryukyoku
-### Ryukyoku by Kyuushu kyuuhai
+## Ryuukyoku
+### Ryuukyoku by Kyuushu kyuuhai
 | Param Name | Param Type | Desc |
 | ---- | ---- | ---- |
 
