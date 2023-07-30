@@ -1,11 +1,40 @@
-## Archer callback function
+### onLogin
+#### This function is called on login
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
 
-| Function Name | Params | Return | Desc |
-|       ----        |  ----  |  ----  | ---- |
-|      onLogin      |  null  |  null  | This function is called on login |
-|     onNewRound    |  null  |  null  | This function will be called every time kyoku starts |
-| onConfirmNewRound |  null  |  null  | This function will be called every time ron/tsumo/ryukyoku |
-|  onPlayerLeaving  |  seat: int  |  null  | This function will be called every time a player disconnects |
-|     onExecute     |  result: *lq.NotifyAIResult, risk: []float64, r: float64, m: float64 | null | This function will be called every time the AI returns a result |
-|        onLN       |  values: ...int  |  null  | only tenhou |
-|     onGameEnd     |  null  |  null  | This function will be called at the end of each match |
+### onNewRound
+#### This function will be called every time kyoku starts
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
+
+### onConfirmNewRound
+#### This function will be called every time ron/tsumo/ryukyoku
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
+
+### onPlayerLeaving
+#### This function will be called every time a player disconnects
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
+| seat |  int |   -  |
+
+### onExecute
+#### This function will be called every time the AI returns a result
+| Param Name | Param Type | Function Return |
+|    ----    |    ----    |       ----      |
+|   result   | *lq.NotifyAIResult |    -    |
+|    risk    |  []float64 |        -        |
+|      r     |   float64  |        -        |
+|      m     |   float64  |        -        |
+
+### onLN
+#### only tenhou
+| Param Name | Param Type | Desc |
+|    ----    |    ----    | ---- |
+|   values   |   ...int   |   -  |
+
+### onGameEnd
+#### This function will be called at the end of each match
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
