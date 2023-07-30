@@ -22,7 +22,7 @@
 |    Kakan    |      6     |   -  |
 |    Riichi   |      7     |   -  |
 | Ron & Tsumo |      9     |   -  |
-|   Ryukyoku  |     10     |   -  |
+|  Ryuukyoku  |     10     |   -  |
 |    Cancel   |    321     |   -  |
 
 ## NotifyAIResult
