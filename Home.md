@@ -1,6 +1,6 @@
 ## Archer Scripts
 - [x] Support Golang
-- [ ] Support Javascript
+- [x] Support Javascript
 
 ## Attention
 package name must be `main`
@@ -12,4 +12,11 @@ package main
 func onLogin() {
 
 }
+```
+```js
+const main = {
+  onLogin: () => {
+
+  }
+};
 ```
