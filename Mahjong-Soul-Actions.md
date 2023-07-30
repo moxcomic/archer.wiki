@@ -16,7 +16,7 @@ This library is used to perform actions in the game.
 > |  RoomType  |    int     | always `0` |
 
 > ## ReJoin
-> ### temporarily unused
+> ### Temporarily unused
 > | Param Name | Param Type | Desc |
 > | ---- | ---- | ---- |
 
@@ -26,7 +26,7 @@ This library is used to perform actions in the game.
 > | ---- | ---- | ---- |
 
 > ## Confirm
-> ### temporarily unused
+> ### Temporarily unused
 > | Param Name | Param Type | Desc |
 > | ---- | ---- | ---- |
 
@@ -36,7 +36,7 @@ This library is used to perform actions in the game.
 > | ---- | ---- | ---- |
 
 > ## Discard
-> ### discard mahjong tiles
+> ### Discard mahjong tiles
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
 > |    Tile    |   string   |   -  |
