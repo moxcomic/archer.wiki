@@ -52,7 +52,7 @@ This library is used to perform actions in the game.
 > |    ----    |    ----    | ---- |
 > |    Tile    |   string   |   -  |
 > |  Tsumogiri |    bool    |   -  |
-> |  IsRiichi  |    bool    | Tell if `I` is in riichi state |
+> |  IsRiichi  |    bool    | Tell if `self` is in riichi state |
 
 > ## ActionReach
 > ### Riichi Action
