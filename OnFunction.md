@@ -29,7 +29,7 @@
 |      m     |   float64  |        -        |
 
 ## onLN
-### only tenhou
+### Only tenhou
 | Param Name | Param Type | Desc |
 |    ----    |    ----    | ---- |
 |   values   |   ...int   |   -  |
