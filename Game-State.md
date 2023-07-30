@@ -12,19 +12,28 @@ A library that records all game information
 > ### Current wind
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
-> |    East    |     int    |   0   |   -  |
-> |    South   |     int    |   1   |   -  |
-> |    West    |     int    |   2   |   -  |
+> returns
+> | Param Name | Param Type | Value | Desc |
+> |    ----    |    ----    |  ---- | ---- |
+> |   Values   |    int     |   -   |   -  |
 
 > ## Ben
 > ### ----
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
+> returns
+> | Param Name | Param Type | Value | Desc |
+> |    ----    |    ----    |  ---- | ---- |
+> |   Values   |    int     |   -   |   -  |
 
 > ## Ju
 > ### Kyoku
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
+> returns
+> | Param Name | Param Type | Value | Desc |
+> |    ----    |    ----    |  ---- | ---- |
+> |   Values   |    int     |   -   |   -  |
 
 > ## DiscardTile
 > ### All player discard tiles
