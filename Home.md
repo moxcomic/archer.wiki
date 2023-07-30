@@ -5,7 +5,7 @@
 ## Attention
 package name must be `main`
 
-example:
+example `auto.go`:
 ```go
 package main
 
@@ -13,6 +13,7 @@ func onLogin() {
 
 }
 ```
+example `auto.js`:
 ```js
 const main = {
   onLogin: () => {
