@@ -102,6 +102,6 @@ This library is used to perform actions in the game.
 > | ---- | ---- | ---- |
 
 > ## ComeBack
-> ### click the `I'm back` button after disconnecting
+> ### Click the `I'm back` button after disconnecting
 > | Param Name | Param Type | Desc |
 > | ---- | ---- | ---- |
