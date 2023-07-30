@@ -1,4 +1,3 @@
-# Mahjong Soul Actions
 This library is used to perform actions in the game.
 
 ## Import
