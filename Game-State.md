@@ -109,3 +109,12 @@ A library that records all game information
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Value   |    int     |   -   |   -  |
+
+>> ## CanIppatsu
+>> ### Is there a player capable of "ippatsu"?
+> | Param Name | Param Type | Value | Desc |
+> |    ----    |    ----    |  ---- | ---- |
+> #### returns
+> | Param Name | Param Type | Value | Desc |
+> |    ----    |    ----    |  ---- | ---- |
+> |    Value   |   []bool   |   -   |   -  |
