@@ -15,6 +15,8 @@ func onLogin() {
 ```
 example `auto.js`:
 ```js
+// The js doesn't need to be imported, it can be used directly
+// For example: const hand = gamestate.Inst().HandTile()
 const main = {
   onLogin: () => {
 
