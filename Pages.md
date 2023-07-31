@@ -22,3 +22,9 @@ Get the current game page object
 >> Get the mouse object
 >> | Param Name | Param Type | Desc |
 >> | ---- | ---- | ---- |
+
+>> #### MustScreenshot
+>> Screenshot and save to file
+>> | Param Name | Param Type | Desc |
+>> |    ----    |    ----    | ---- |
+>> |   ToFile   |   string   |  -   |
