@@ -12,6 +12,10 @@ Get the current game page object
 ### Get pages pool
 | Param Name | Param Type | Desc |
 | ---- | ---- | ---- |
+#### returns
+| Param Name | Param Type | Desc |
+|    ----    |    ----    | ---- |
+|    Page    |   *Page    | ---- |
 
 > ### Get
 > | Param Name | Param Type | Desc |
