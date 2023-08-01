@@ -118,3 +118,21 @@ A library that records all game information
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
 > |    Value   |   []bool   |   -   |   -  |
+
+> ## GlobalLeftTile
+> ### Discard all players in order
+> | Param Name | Param Type | Value | Desc |
+> |    ----    |    ----    |  ---- | ---- |
+> #### returns
+> | Param Name | Param Type | Value | Desc |
+> |    ----    |    ----    |  ---- | ---- |
+> |    Value   |  []string  |   -   |   -  |
+
+> ## RiichiAt
+> ### Sequential riichi index of all players (in GlobalLeftTile)
+> | Param Name | Param Type | Value | Desc |
+> |    ----    |    ----    |  ---- | ---- |
+> #### returns
+> | Param Name | Param Type | Value | Desc |
+> |    ----    |    ----    |  ---- | ---- |
+> |    Value   |    []int   |   -   |   -  |
