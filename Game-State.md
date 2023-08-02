@@ -60,7 +60,7 @@ A library that records all game information
 > ### `Only Mahjong Soul`, Determine whether an action can be performed
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
-> |    Type    |   uint32   |   -   |   -  |
+> |    Type    |    int     |   -   |   -  |
 > #### returns
 > | Param Name | Param Type | Value | Desc |
 > |    ----    |    ----    |  ---- | ---- |
