@@ -38,3 +38,8 @@
 ### This function will be called at the end of each match
 | Param Name | Param Type | Desc |
 | ---- | ---- | ---- |
+
+## onServerDisconnect
+### Called when disconnecting from the server
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
