@@ -9,17 +9,35 @@ example `auto.go`:
 ```go
 package main
 
-func onLogin() {
+import (
+  "github.com/moxcomic/lq"
+)
 
-}
+func onLogin() { }
+
+func onNewRound() { }
+
+func onConfirmNewRound() { }
+
+func onPlayerLeaving(seat int) { }
+
+func onExecute(result *lq.NotifyAIResult, risk []float64, r float64, m float64) { }
+
+func onGameEnd() { }
+
+func onServerDisconnect() { }
 ```
 example `auto.js`:
 ```js
 // The js doesn't need to be imported, it can be used directly
 // For example: const hand = gamestate.Inst().HandTile()
 const main = {
-  onLogin: () => {
-
-  }
+  onLogin: () => { },
+  onNewRound: () => { },
+  onConfirmNewRound: () => { },
+  onPlayerLeaving: (seat) => { },
+  onExecute: (result, risk, r, m) => { },
+  onGameEnd: () => { },
+  onServerDisconnect: () => { }
 };
 ```
