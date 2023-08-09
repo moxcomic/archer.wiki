@@ -17,8 +17,8 @@ This library is used to perform actions in the game.
 > ### Join the matchmaking queue
 > | Param Name | Param Type | Desc |
 > |    ----    |    ----    | ---- |
-> |   RoomID   |    int     |   -  |
-> |  RoomType  |    int     | always `0` in matching queue |
+> |   RoomID   |    int     | always `0` in matching queue |
+> |  RoomType  |    int     |   -  |
 
 > ## ActionReJoin
 > ### Automatic call
