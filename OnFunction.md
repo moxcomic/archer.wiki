@@ -3,6 +3,16 @@
 | Param Name | Param Type | Desc |
 | ---- | ---- | ---- |
 
+## onRoomGameStart
+#### This function is called on room game start
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
+
+## onMatchGameStart
+#### This function is called on match game start
+| Param Name | Param Type | Desc |
+| ---- | ---- | ---- |
+
 ## onNewRound
 ### This function will be called every time kyoku starts
 | Param Name | Param Type | Desc |
