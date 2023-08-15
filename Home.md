@@ -15,6 +15,10 @@ import (
 
 func onLogin() { }
 
+func onRoomGameStart() { }
+
+func onMatchGameStart() { }
+
 func onNewRound() { }
 
 func onConfirmNewRound() { }
@@ -33,6 +37,8 @@ example `auto.js`:
 // For example: const hand = gamestate.Inst().HandTile()
 const main = {
   onLogin: () => { },
+  onRoomGameStart: () => { },
+  onMatchGameStart: () => { },
   onNewRound: () => { },
   onConfirmNewRound: () => { },
   onPlayerLeaving: (seat) => { },
