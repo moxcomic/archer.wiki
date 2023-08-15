@@ -22,6 +22,11 @@ Get the current game page object
 > |    ----    |    ----    | ---- |
 > |   Index    |     int    | always `0` |
 
+>> #### Reload
+>> Refresh the game page
+>> | Param Name | Param Type | Desc |
+>> | ---- | ---- | ---- |
+
 >> #### Mouse
 >> Get the mouse object
 >> | Param Name | Param Type | Desc |
