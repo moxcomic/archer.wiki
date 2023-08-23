@@ -1,13 +1,6 @@
 A mouse event library
 
-## MoveLinear
-| Param Name |  Param Type | Desc |
-|    ----    |     ----    | ---- |
-|     To     | proto.Point |   -  |
-|    Steps   |     int     |   -  |
-
-## Click
-| Param Name |       Param Type      | Desc |
-|    ----    |          ----         | ---- |
-|   Button   | proto.InputMouseButto |   -  |
-|   Count    |          int          |   -  |
+```golang
+func MoveLinear(to *proto.Point, steps int)
+func Click(button proto.ButtonType, count int)
+```
