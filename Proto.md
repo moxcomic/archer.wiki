@@ -3,24 +3,13 @@ Type define
 ## Import
 `github.com/go-rod/rod/lib/proto`
 
-## proto.Point
-| Param Name |  Param Type | Desc |
-|    ----    |     ----    | ---- |
-|     X      |   float64   |   -  |
-|     Y      |   float64   |   -  |
+```golang
+type Point struct {
+  X float64
+  Y float64
+}
 
-## proto.NewPoint
-| Param Name |  Param Type | Desc |
-|    ----    |     ----    | ---- |
-|     X      |   float64   |   -  |
-|     Y      |   float64   |   -  |
-#### returns
-| Param Name |    Param Type  | Desc |
-|    ----    |       ----     | ---- |
-|   Value    | proto.NewPoint |   -  |
+func NewPoint(x, y float64) *Point
 
-
-## proto.InputMouseButton
-|      Param Name      |  Param Type | Value | Desc |
-|         ----         |     ----    | ----  | ---- |
-| InputMouseButtonLeft |    string   | left  |   -  |
+type InputMouseButtonLeft string = "left"
+```
