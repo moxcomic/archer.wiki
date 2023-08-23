@@ -3,80 +3,14 @@ In scripts, the entire object will be released at the end of each call, so this 
 ## Import
 `github.com/moxcomic/Archer/variable`
 
-## Inst
-### Get Variable object, any use of this library must first create the object.
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
-
-> ## GetVar
-> ### Get the original object
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Name    |   string   |   -  |
-> #### returns
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   Value1   |    any     |   -  |
-
-> ## GetBool
-> ### Get the bool value of object
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Name    |   string   |   -  |
-> #### returns
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   Value1   |    bool    |   -  |
-
-> ## GetString
-> ### Get the string value of object
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Name    |   string   |   -  |
-> #### returns
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   Value1   |   string   |   -  |
-
-> ## GetInt
-> ### Get the int value of object
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Name    |   string   |   -  |
-> #### returns
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   Value1   |    int     |   -  |
-
-> ## GetFloat64
-> ### Get the float64 value of object
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Name    |   string   |   -  |
-> #### returns
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   Value1   |   float64  |   -  |
-
-> ## GetByte
-> ### Get the byte value of object
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Name    |   string   |   -  |
-> #### returns
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   Value1   |   []byte   |   -  |
-
-> ## SetVar
-> ### Set the value of object
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Name    |   string   |   -  |
-> |    Value   |    any     |   -  |
-
-> ## DeleteVar
-> ### Delete the value of object
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Name    |   string   |   -  |
+```golang
+func Inst() *Variable
+func (self *Variable) GetVar(name string) any
+func (self *Variable) GetBool(name string) bool
+func (self *Variable) GetString(name string) string
+func (self *Variable) GetInt(name string) int
+func (self *Variable) GetFloat64(name string) float64
+func (self *Variable) GetByte(name string) []byte
+func (self *Variable) SetVar(name string, value any)
+func (self *Variable) DeleteVar(name string)
+```
