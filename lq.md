@@ -1,16 +1,22 @@
 ## Import
 `github.com/moxcomic/lq`
 
-## AIResult
-### Params
-| Params Name | Params Type | Desc |
-|     ----    |     ----    | ---- |
-|     Type    |    uint32   |   -  |
-|     Tile    |    string   |   -  |
-|     Moqie   |     bool    |   -  |
-| Combination |   []string  |   -  |
-|    Score    |   float64   |   -  |
+```golang
+type AIResult struct {
+  Type uint32
+  Tile string
+  Moqie bool
+  Combination []string
+  Score float64
+}
 
+type NotifyAIResult struct {
+  Result []*lq.AIResult
+  Shanten int
+  Rrrr int
+  Mmmm int
+}
+```
 ### Type
 |  Type Name  | Type Value | Desc |
 |    ----     |    ----    | ---- |
@@ -24,11 +30,3 @@
 | Ron & Tsumo |      9     |   -  |
 |  Ryuukyoku  |     10     |   -  |
 |    Cancel   |    321     |   -  |
-
-## NotifyAIResult
-| Params Name | Params Type | Desc |
-|     ----    |     ----    | ---- |
-|    Result   | []*lq.AIResult |  -  |
-|   Shanten   |     int     |   -  |
-|     Rrrr    |     int     |   -  |
-|     Mmmm    |     int     |   -  |
