@@ -3,110 +3,23 @@ This library is used to perform actions in the game.
 ## Import
 `tenhouclient "github.com/moxcomic/engine/tenhou_client"`
 
-## Inst
-### Get tenhou action object, any use of this library must first create the object.
-| Param Name | Param Type | Desc |
-| ---- | ---- | ---- |
-
-> ## GOK
-> ### Automatic call
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
-
-> ## ActionYuYue
-> ### Join the matchmaking queue
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   RoomID   |    int     | always `0` in matching queue |
-> |  RoomType  |    int     |   -  |
-
-> ## ActionReJoin
-> ### Automatic call
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
-
-> ## ActionCancelYuYue
-> ### Cancel the matching queue that has joined
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
-
-> ## Lobby
-> ### Join the private room
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   RoomID   |    int     |   -  |
-
-> ## ConfirmNewRound
-> ### `OK` at the end of each round
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
-
-> ## Bye
-> ### Automatic call
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
-
-> ## ActionDiscard
-> ### Discard mahjong tiles
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Tile    |   string   |   -  |
-> |  Tsumogiri |    bool    |   -  |
-> |  IsRiichi  |    bool    | Tell if `self` is in riichi state |
-
-> ## ActionReach
-> ### Riichi Action
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
-
-> ## ActionChi
-> ### Chii mahjong tiles
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   Tile0    |   string   |   -  |
-> |   Tile1    |   string   |   -  |
-
-> ## ActionPon
-> ### Pon mahjong tiles
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |   Tile0    |   string   |   -  |
-> |   Tile1    |   string   |   -  |
-
-> ## ActionMinkan
-> ### Daimingkan mahjong tiles
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Tile    |   string   |   -  |
-
-> ## ActionKakan
-> ### Kakan mahjong tiles
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Tile    |   string   |   -  |
-
-> ## ActionAnkan
-> ### Ankan mahjong tiles
-> | Param Name | Param Type | Desc |
-> |    ----    |    ----    | ---- |
-> |    Tile    |   string   |   -  |
-
-> ## ActionRyuukyoku
-> ### Ryuukyoku by Kyuushu kyuuhai
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
-
-> ## ActionTsumo
-> ### Win by Tsumo
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
-
-> ## ActionRon
-> ### Win by Ron
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
-
-> ### ActionCancel
-> ### Cancel `chii, pon, ankan, kakan, ron, tsumo` actions
-> | Param Name | Param Type | Desc |
-> | ---- | ---- | ---- |
+```golang
+func Inst() *Client
+func (self *Client) GOK()
+func (self *Client) ActionYuYue(roomId int, roomType int)
+func (self *Client) ActionReJoin()
+func (self *Client) ActionCancelYuYue()
+func (self *Client) Lobby(roomID int)
+func (self *Client) ConfirmNewRound()
+func (self *Client) ActionDiscard(tile string, tsumogiri bool, isRiichi bool)
+func (self *Client) ActionReach()
+func (self *Client) ActionChi(tile0 string, tile1 string)
+func (self *Client) ActionPon(tile0 string, tile1 string)
+func (self *Client) ActionMinkan(tile string)
+func (self *Client) ActionKakan(tile string)
+func (self *Client) ActionAnkan(tile string)
+func (self *Client) ActionRyuukyoku()
+func (self *Client) ActionTsumo()
+func (self *Client) ActionRon()
+func (self *Client) ActionCancel()
+```
