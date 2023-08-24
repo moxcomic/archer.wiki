@@ -10,4 +10,5 @@ func onLN(values ...int)
 func onGameEnd()
 func onServerDisconnect()
 func onWeChatMessage(value string)
+func onDiscordMessage(value string)
 ```
