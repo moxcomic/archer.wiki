@@ -9,4 +9,5 @@ func onExecute(result *lq.NotifyAIResult, risk []float64, r, m float64)
 func onLN(values ...int)
 func onGameEnd()
 func onServerDisconnect()
+func onWeChatMessage(value string)
 ```
