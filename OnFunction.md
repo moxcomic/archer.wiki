@@ -12,4 +12,5 @@ func onServerDisconnect()
 func onWeChatMessage(value string)
 func onDiscordMessage(value string)
 func onTelegramMessage(value string)
+func onSyncGame()
 ```
