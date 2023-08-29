@@ -2,6 +2,7 @@
 func onLogin()
 func onRoomGameStart()
 func onMatchGameStart()
+func onSyncGame()
 func onAuthGame()
 func onEnterGame()
 func onMJStart()
@@ -15,5 +16,4 @@ func onServerDisconnect()
 func onWeChatMessage(value string)
 func onDiscordMessage(value string)
 func onTelegramMessage(value string)
-func onSyncGame()
 ```
