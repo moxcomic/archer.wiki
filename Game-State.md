@@ -25,4 +25,5 @@ func (self *GameState) RiichiAt() []int
 func (self *GameState) Level() string
 func (self *GameState) LevelScore() uint32
 func (self *GameState) IsInSyncGame() bool
+func (*gamestate.GameState).Melds() [][][]string
 ```
