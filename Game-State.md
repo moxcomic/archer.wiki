@@ -14,6 +14,7 @@ func (self *GameState) Ju() int
 func (self *GameState) DiscardTile() [][]string
 func (self *GameState) Riichi() [][]bool
 func (self *GameState) IsCan(int) bool
+func (self *GameState) IsCanOperations() bool
 func (self *GameState) IsOperation(uint32) bool
 func (self *GameState) SetUseMouse(bool)
 func (self *GameState) HandTile() []string
