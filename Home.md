@@ -25,7 +25,7 @@ func onConfirmNewRound() { }
 
 func onPlayerLeaving(seat int) { }
 
-func onExecute(result *lq.NotifyAIResult, risk []float64, r float64, m float64) { }
+func onExecute(result *lq.NotifyAIResult, risk []float64, rating, matches, fivePer, tenPer float64)
 
 func onGameEnd() { }
 
