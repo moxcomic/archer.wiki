@@ -42,7 +42,7 @@ const main = {
   onNewRound: () => { },
   onConfirmNewRound: () => { },
   onPlayerLeaving: (seat) => { },
-  onExecute: (result, risk, r, m) => { },
+  onExecute: (result, risk, r, m, f, t) => { },
   onGameEnd: () => { },
   onServerDisconnect: () => { }
 };
