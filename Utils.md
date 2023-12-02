@@ -8,5 +8,5 @@ A special feature assistance library for Archer.
 
 ```golang
 func Inst() *Utils
-func (self *GameState) ChangeEngine(engine string)
+func (self *Utils) ChangeEngine(engine string)
 ```
