@@ -1,0 +1,12 @@
+A special feature assistance library for Archer.
+
+## Import
+`github.com/moxcomic/Archer/utils`
+
+## Attention
+`Please note: After switching engines, the change will take effect in the next hand. It will not switch during the current hand. For example, if you switch during East-2, zero honba, the change will only be effective from East-3 or East-2, one honba onwards.`
+
+```golang
+func Inst() *Utils
+func (self *GameState) ChangeEngine(engine string)
+```
