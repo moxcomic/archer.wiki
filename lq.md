@@ -29,5 +29,5 @@ type NotifyAIResult struct {
 |    Riichi   |      7     |   -  |
 |    Tsumo    |      8     |   -  |
 |     Ron     |      9     |   -  |
-|  Ryuukyoku  |     10     |   -  |
+|   Ryukyoku  |     10     |   -  |
 |    Cancel   |    321     |   -  |
