@@ -27,6 +27,7 @@ type NotifyAIResult struct {
 |    Minkan   |      5     |   -  |
 |    Kakan    |      6     |   -  |
 |    Riichi   |      7     |   -  |
-| Ron & Tsumo |      9     |   -  |
+|    Tsumo    |      8     |   -  |
+|     Ron     |      9     |   -  |
 |  Ryuukyoku  |     10     |   -  |
 |    Cancel   |    321     |   -  |
