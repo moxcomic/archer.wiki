@@ -11,6 +11,7 @@ func Inst() *GameState
 func (self *GameState) Chang() int
 func (self *GameState) Ben() int
 func (self *GameState) Ju() int
+func (self *GameState) Score() []int32
 func (self *GameState) DiscardTile() [][]string
 func (self *GameState) Riichi() [][]bool
 func (self *GameState) IsCan(int) bool
