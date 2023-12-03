@@ -21,7 +21,7 @@ func onMatchGameStart() { }
 
 func onNewRound() { }
 
-func onConfirmNewRound() { }
+func onRoundEnd() { }
 
 func onPlayerLeaving(seat int) { }
 
@@ -40,7 +40,7 @@ const main = {
   onRoomGameStart: () => { },
   onMatchGameStart: () => { },
   onNewRound: () => { },
-  onConfirmNewRound: () => { },
+  onRoundEnd: () => { },
   onPlayerLeaving: (seat) => { },
   onExecute: (result, risk, r, m, f, t) => { },
   onGameEnd: () => { },
