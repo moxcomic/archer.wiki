@@ -8,6 +8,7 @@ type AIResult struct {
   Moqie bool
   Combination []string
   Score float64
+  Chong float64
 }
 
 type NotifyAIResult struct {
