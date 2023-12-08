@@ -48,4 +48,5 @@ func (self *GameState) Level() string
 func (self *GameState) LevelScore() uint32
 func (self *GameState) IsInSyncGame() bool
 func (self *GameState) Melds() [][][]string
+func (self *GameState) RoundEnd() *RoundEnd
 ```
