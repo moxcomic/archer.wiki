@@ -2,6 +2,8 @@
 `github.com/moxcomic/lq`
 
 ```golang
+// Please be sure to use the 'Get' method, such as 'GetTile()'.
+
 type AIResult struct {
   Type uint32
   Tile string
