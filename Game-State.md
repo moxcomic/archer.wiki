@@ -28,6 +28,7 @@ type Hules struct {
 
 ```golang
 func Inst() *GameState
+func (self *GameState) IsLiqi3() bool
 func (self *GameState) Chang() int
 func (self *GameState) Ben() int
 func (self *GameState) Ju() int
