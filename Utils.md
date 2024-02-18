@@ -9,4 +9,5 @@ A special feature assistance library for Archer.
 ```golang
 func Inst() *Utils
 func (self *Utils) ChangeEngine(engine string)
+func (self *Utils) Polarity(polarity bool)
 ```
