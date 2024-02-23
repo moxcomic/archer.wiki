@@ -10,4 +10,5 @@ A special feature assistance library for Archer.
 func Inst() *Utils
 func (self *Utils) ChangeEngine(engine string)
 func (self *Utils) Polarity(polarity bool)
+func (self *Utils) DispatchBot(distance float64, lobby, speed string, model ...string) error
 ```
