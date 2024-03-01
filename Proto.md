@@ -11,5 +11,5 @@ type Point struct {
 
 func NewPoint(x, y float64) *Point
 
-type InputMouseButtonLeft string = "left"
+var InputMouseButtonLeft string = "left"
 ```
