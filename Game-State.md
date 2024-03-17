@@ -40,7 +40,7 @@ func (self *GameState) Ju() int
 func (self *GameState) Oya() int
 func (self *GameState) Score() []int32
 func (self *GameState) DiscardTile() [][]string
-func (self *GameState) Riichi() [][]bool
+func (self *GameState) Riichi() []bool
 func (self *GameState) IsCan(int) bool
 func (self *GameState) IsCanOperations() bool
 func (self *GameState) IsOperation(uint32) bool
