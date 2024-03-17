@@ -44,7 +44,7 @@ func (self *GameState) Riichi() []bool
 func (self *GameState) IsCan(int) bool
 func (self *GameState) IsCanOperations() bool
 func (self *GameState) IsOperation(uint32) bool
-func (self *GameState) SetUseMouse(bool)
+func (self *GameState) SetUserUseMouse(bool)
 func (self *GameState) HandTile() []string
 func (self *GameState) OperationCombination(uint32) []string
 func (self *GameState) LeftTileCount() int
